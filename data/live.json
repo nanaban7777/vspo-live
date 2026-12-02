@@ -1,4 +1,45 @@
 {
-  "updatedAt": "2026-12-02T04:52:35.023581+00:00",
-  "streams": []
+  "updatedAt": "2026-12-02T10:16:57.180499+00:00",
+  "streams": [
+    {
+      "memberName": "銀城サイネ",
+      "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
+      "channelTitle": "銀城サイネ / Ginjo Saine",
+      "videoId": "PgWUz85_bgI",
+      "title": "【RUST】YONIGE!?!?! ／ けんきさん、イナゴンさん、ころんさん、かんせるさん【ぶいすぽっ！ #銀城サイネ 】",
+      "thumbnail": "https://i.ytimg.com/vi/PgWUz85_bgI/hqdefault.jpg",
+      "publishedAt": "2026-12-02T09:34:03Z",
+      "url": "https://www.youtube.com/watch?v=PgWUz85_bgI"
+    },
+    {
+      "memberName": "兎咲ミミ",
+      "channelId": "UCnvVG9RbOW3J6Ifqo-zKLiw",
+      "channelTitle": "兎咲ミミ / Tosaki Mimi",
+      "videoId": "tkl1Kq9YD4w",
+      "title": "【Rust】ファームしかできないけど役に立ちたい気持ち【ぶいすぽ/兎咲ミミ】",
+      "thumbnail": "https://i.ytimg.com/vi/tkl1Kq9YD4w/hqdefault.jpg",
+      "publishedAt": "2026-12-02T08:16:20Z",
+      "url": "https://www.youtube.com/watch?v=tkl1Kq9YD4w"
+    },
+    {
+      "memberName": "空澄セナ",
+      "channelId": "UCF_U2GCKHvDz52jWdizppIA",
+      "channelTitle": "空澄セナ -Asumi Sena-",
+      "videoId": "VBGHtT6oArw",
+      "title": "【TFT】TFT新シーズンいくよ w/おしず【空澄セナ/ぶいすぽっ！】",
+      "thumbnail": "https://i.ytimg.com/vi/VBGHtT6oArw/hqdefault.jpg",
+      "publishedAt": "2026-12-02T07:14:38Z",
+      "url": "https://www.youtube.com/watch?v=VBGHtT6oArw"
+    },
+    {
+      "memberName": "小森めと",
+      "channelId": "UCzUNASdzI4PV5SlqtYwAkKQ",
+      "channelTitle": "Met Channel / 小森めと ",
+      "videoId": "PD584UZ4CJo",
+      "title": "【potato please】昼チル【 ぶいすぽっ！ / 小森めと 】",
+      "thumbnail": "https://i.ytimg.com/vi/PD584UZ4CJo/hqdefault.jpg",
+      "publishedAt": "2026-12-02T06:03:02Z",
+      "url": "https://www.youtube.com/watch?v=PD584UZ4CJo"
+    }
+  ]
 }
