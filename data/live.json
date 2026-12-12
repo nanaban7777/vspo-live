@@ -1,4 +1,35 @@
 {
-  "updatedAt": "2026-12-12T00:57:01.770240+00:00",
-  "streams": []
+  "updatedAt": "2026-12-12T17:30:00.440432+00:00",
+  "streams": [
+    {
+      "memberName": "空澄セナ",
+      "channelId": "UCF_U2GCKHvDz52jWdizppIA",
+      "channelTitle": "空澄セナ -Asumi Sena-",
+      "videoId": "sj93p2Ll2ww",
+      "title": "【TFT】深夜から熱血のTFTエメいくぞ～ w/おしず【空澄セナ/ぶいすぽっ！】",
+      "thumbnail": "https://i.ytimg.com/vi/sj93p2Ll2ww/hqdefault.jpg",
+      "publishedAt": "2026-12-12T14:41:15Z",
+      "url": "https://www.youtube.com/watch?v=sj93p2Ll2ww"
+    },
+    {
+      "memberName": "紡木こかげ",
+      "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
+      "channelTitle": "紡木こかげ",
+      "videoId": "WmDbBBjbF-k",
+      "title": "【VALORANT】デビクラ練習！助っ人あり【ぶいすぽっ！ / 紡木こかげ】",
+      "thumbnail": "https://i.ytimg.com/vi/WmDbBBjbF-k/hqdefault.jpg",
+      "publishedAt": "2026-12-12T12:55:01Z",
+      "url": "https://www.youtube.com/watch?v=WmDbBBjbF-k"
+    },
+    {
+      "memberName": "龍巻ちせ",
+      "channelId": "UCoW8qQy80mKH0RJTKAK-nNA",
+      "channelTitle": "龍巻ちせ / Tatsumaki Chise",
+      "videoId": "Cw-ARX9fuN8",
+      "title": "◤  ELDEN RING DLC ◢　＃18 まだまだ遊べるんだな…   ◤ぶいすぽっ！ #龍巻ちせ ⁠◢",
+      "thumbnail": "https://i.ytimg.com/vi/Cw-ARX9fuN8/hqdefault.jpg",
+      "publishedAt": "2026-12-12T12:45:58Z",
+      "url": "https://www.youtube.com/watch?v=Cw-ARX9fuN8"
+    }
+  ]
 }
