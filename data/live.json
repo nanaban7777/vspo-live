@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-23T09:37:08.083701+00:00",
+  "updatedAt": "2026-12-23T17:39:36.348201+00:00",
   "streams": [
+    {
+      "memberName": "千燈ゆうひ",
+      "channelId": "UCuDY3ibSP2MFRgf7eo3cojg",
+      "channelTitle": "千燈ゆうひ",
+      "videoId": "5ChseTtPX0Q",
+      "title": "【VCR STORY】ラジ体しにきました　新台導入！？【 ぶいすぽっ！ / 千燈ゆうひ 】",
+      "thumbnail": "https://i.ytimg.com/vi/5ChseTtPX0Q/hqdefault.jpg",
+      "publishedAt": "2026-12-23T16:02:30Z",
+      "url": "https://www.youtube.com/watch?v=5ChseTtPX0Q"
+    },
+    {
+      "memberName": "龍巻ちせ",
+      "channelId": "UCoW8qQy80mKH0RJTKAK-nNA",
+      "channelTitle": "龍巻ちせ / Tatsumaki Chise",
+      "videoId": "wV1NUpGsNhA",
+      "title": "◤ 雑談 ◢  寝る前のお絵描き雑談  ◤ぶいすぽっ！ #龍巻ちせ ⁠◢",
+      "thumbnail": "https://i.ytimg.com/vi/wV1NUpGsNhA/hqdefault.jpg",
+      "publishedAt": "2026-12-23T13:04:44Z",
+      "url": "https://www.youtube.com/watch?v=wV1NUpGsNhA"
+    },
+    {
+      "memberName": "一ノ瀬うるは",
+      "channelId": "UC5LyYg6cCA4yHEYvtUsir3g",
+      "channelTitle": "一ノ瀬うるは",
+      "videoId": "RUbTABRoIW4",
+      "title": "【VCR STORY】休み明けのセカイ【ぶいすぽ/一ノ瀬うるは】",
+      "thumbnail": "https://i.ytimg.com/vi/RUbTABRoIW4/hqdefault.jpg",
+      "publishedAt": "2026-12-23T12:05:09Z",
+      "url": "https://www.youtube.com/watch?v=RUbTABRoIW4"
+    },
+    {
+      "memberName": "英リサ",
+      "channelId": "UCurEA8YoqFwimJcAuSHU0MQ",
+      "channelTitle": "英リサ.Hanabusa Lisa",
+      "videoId": "nzIRWHFgFAs",
+      "title": "【VCR STORY】目標　犯罪でなるべく死なない　# ８【ぶいすぽっ！/英リサ】",
+      "thumbnail": "https://i.ytimg.com/vi/nzIRWHFgFAs/hqdefault.jpg",
+      "publishedAt": "2026-12-23T09:37:50Z",
+      "url": "https://www.youtube.com/watch?v=nzIRWHFgFAs"
+    },
     {
       "memberName": "銀城サイネ",
       "channelId": "UC2xXx1m1jeL0W84_0jTg-Yw",
@@ -40,26 +80,6 @@
       "thumbnail": "https://i.ytimg.com/vi/5DxUk6OASbY/hqdefault.jpg",
       "publishedAt": "2026-12-23T08:29:23Z",
       "url": "https://www.youtube.com/watch?v=5DxUk6OASbY"
-    },
-    {
-      "memberName": "胡桃のあ",
-      "channelId": "UCIcAj6WkJ8vZ7DeJVgmeqKw",
-      "channelTitle": "胡桃のあ",
-      "videoId": "YzPS4ZMd79s",
-      "title": "【 APEX 】つなさん！オトモさせてください！【 ぶいすぽっ！胡桃のあ 】",
-      "thumbnail": "https://i.ytimg.com/vi/YzPS4ZMd79s/hqdefault.jpg",
-      "publishedAt": "2026-12-23T07:24:29Z",
-      "url": "https://www.youtube.com/watch?v=YzPS4ZMd79s"
-    },
-    {
-      "memberName": "猫汰つな",
-      "channelId": "UCIjdfjcSaEgdjwbgjxC3ZWg",
-      "channelTitle": "猫汰つな / Nekota Tsuna",
-      "videoId": "zUb8n239Hm8",
-      "title": "【APEX】APEX女子によるとオルター使いはモテるらしいので練習します　【ぶいすぽ / 猫汰つな】",
-      "thumbnail": "https://i.ytimg.com/vi/zUb8n239Hm8/hqdefault.jpg",
-      "publishedAt": "2026-12-23T06:00:47Z",
-      "url": "https://www.youtube.com/watch?v=zUb8n239Hm8"
     }
   ]
 }
