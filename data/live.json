@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-26T09:12:57.257029+00:00",
+  "updatedAt": "2026-12-26T16:42:40.645397+00:00",
   "streams": [
+    {
+      "memberName": "千燈ゆうひ",
+      "channelId": "UCuDY3ibSP2MFRgf7eo3cojg",
+      "channelTitle": "千燈ゆうひ",
+      "videoId": "E-Kqr2zMP5U",
+      "title": "【VCR STORY】くしゃみが多くてすみません【 ぶいすぽっ！ / 千燈ゆうひ 】",
+      "thumbnail": "https://i.ytimg.com/vi/E-Kqr2zMP5U/hqdefault.jpg",
+      "publishedAt": "2026-12-26T10:56:30Z",
+      "url": "https://www.youtube.com/watch?v=E-Kqr2zMP5U"
+    },
+    {
+      "memberName": "龍巻ちせ",
+      "channelId": "UCoW8qQy80mKH0RJTKAK-nNA",
+      "channelTitle": "龍巻ちせ / Tatsumaki Chise",
+      "videoId": "hkHEkt3BsAw",
+      "title": "◤ 雑談 ◢  今年ラストのお絵描き雑談！終わらせる！  ◤ぶいすぽっ！ #龍巻ちせ ⁠◢",
+      "thumbnail": "https://i.ytimg.com/vi/hkHEkt3BsAw/hqdefault.jpg",
+      "publishedAt": "2026-12-26T10:31:35Z",
+      "url": "https://www.youtube.com/watch?v=hkHEkt3BsAw"
+    },
+    {
+      "memberName": "英リサ",
+      "channelId": "UCurEA8YoqFwimJcAuSHU0MQ",
+      "channelTitle": "英リサ.Hanabusa Lisa",
+      "videoId": "pso-AqaS-wg",
+      "title": "【VCR STORY】いっぱい銃うつ　# １２【ぶいすぽっ！/英リサ】",
+      "thumbnail": "https://i.ytimg.com/vi/pso-AqaS-wg/hqdefault.jpg",
+      "publishedAt": "2026-12-26T09:28:44Z",
+      "url": "https://www.youtube.com/watch?v=pso-AqaS-wg"
+    },
+    {
+      "memberName": "橘ひなの",
+      "channelId": "UCvUc0m317LWTTPZoBQV479A",
+      "channelTitle": "橘ひなの / Hinano Tachibana",
+      "videoId": "ZSr6VcJ7h_Y",
+      "title": "【 VCR STORY 】 今日も頑張るぞ🚁【ぶいすぽっ！/橘ひなの】",
+      "thumbnail": "https://i.ytimg.com/vi/ZSr6VcJ7h_Y/hqdefault.jpg",
+      "publishedAt": "2026-12-26T09:13:09Z",
+      "url": "https://www.youtube.com/watch?v=ZSr6VcJ7h_Y"
+    },
     {
       "memberName": "兎咲ミミ",
       "channelId": "UCnvVG9RbOW3J6Ifqo-zKLiw",
@@ -12,6 +52,16 @@
       "url": "https://www.youtube.com/watch?v=qFh9Ysq4VIs"
     },
     {
+      "memberName": "藍沢エマ",
+      "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+      "channelTitle": "藍沢エマ / Aizawa Ema",
+      "videoId": "vwnyFWHNOhE",
+      "title": "【VCR STORY】#12 残すは船【ぶいすぽっ！/ 藍沢エマ】",
+      "thumbnail": "https://i.ytimg.com/vi/vwnyFWHNOhE/hqdefault.jpg",
+      "publishedAt": "2026-12-26T08:25:19Z",
+      "url": "https://www.youtube.com/watch?v=vwnyFWHNOhE"
+    },
+    {
       "memberName": "一ノ瀬うるは",
       "channelId": "UC5LyYg6cCA4yHEYvtUsir3g",
       "channelTitle": "一ノ瀬うるは",
@@ -20,16 +70,6 @@
       "thumbnail": "https://i.ytimg.com/vi/9pqsoqlcWp4/hqdefault.jpg",
       "publishedAt": "2026-12-26T08:21:39Z",
       "url": "https://www.youtube.com/watch?v=9pqsoqlcWp4"
-    },
-    {
-      "memberName": "紡木こかげ",
-      "channelId": "UC-WX1CXssCtCtc2TNIRnJzg",
-      "channelTitle": "紡木こかげ",
-      "videoId": "NCWaGGo0pos",
-      "title": "【今夜のつむおは何を食う】今夜も美味しいご飯を決めるぞお～🥄 #１６【ぶいすぽっ！ / 紡木こかげ】",
-      "thumbnail": "https://i.ytimg.com/vi/NCWaGGo0pos/hqdefault.jpg",
-      "publishedAt": "2026-12-26T07:42:38Z",
-      "url": "https://www.youtube.com/watch?v=NCWaGGo0pos"
     }
   ]
 }
