@@ -1,4 +1,55 @@
 {
-  "updatedAt": "2026-12-27T02:04:59.058135+00:00",
-  "streams": []
+  "updatedAt": "2026-12-27T09:36:45.343487+00:00",
+  "streams": [
+    {
+      "memberName": "橘ひなの",
+      "channelId": "UCvUc0m317LWTTPZoBQV479A",
+      "channelTitle": "橘ひなの / Hinano Tachibana",
+      "videoId": "GmmR9fZX_zs",
+      "title": "【 VCR STORY 】 うおおおおおおおおお【ぶいすぽっ！/橘ひなの】",
+      "thumbnail": "https://i.ytimg.com/vi/GmmR9fZX_zs/hqdefault.jpg",
+      "publishedAt": "2026-12-27T09:06:12Z",
+      "url": "https://www.youtube.com/watch?v=GmmR9fZX_zs"
+    },
+    {
+      "memberName": "兎咲ミミ",
+      "channelId": "UCnvVG9RbOW3J6Ifqo-zKLiw",
+      "channelTitle": "兎咲ミミ / Tosaki Mimi",
+      "videoId": "PTdmCDHI79M",
+      "title": "【VCR STORY】#13  失敗は成功のもと【ぶいすぽ/兎咲ミミ】",
+      "thumbnail": "https://i.ytimg.com/vi/PTdmCDHI79M/hqdefault.jpg",
+      "publishedAt": "2026-12-27T08:46:55Z",
+      "url": "https://www.youtube.com/watch?v=PTdmCDHI79M"
+    },
+    {
+      "memberName": "藍沢エマ",
+      "channelId": "UCPkKpOHxEDcwmUAnRpIu-Ng",
+      "channelTitle": "藍沢エマ / Aizawa Ema",
+      "videoId": "U-2JCGQdY9g",
+      "title": "【VCR STORY】#13 キッズと大人たち【ぶいすぽっ！/ 藍沢エマ】",
+      "thumbnail": "https://i.ytimg.com/vi/U-2JCGQdY9g/hqdefault.jpg",
+      "publishedAt": "2026-12-27T08:38:42Z",
+      "url": "https://www.youtube.com/watch?v=U-2JCGQdY9g"
+    },
+    {
+      "memberName": "英リサ",
+      "channelId": "UCurEA8YoqFwimJcAuSHU0MQ",
+      "channelTitle": "英リサ.Hanabusa Lisa",
+      "videoId": "vnyg35edHJY",
+      "title": "【VCR STORY】落ち着け俺　# １3【ぶいすぽっ！/英リサ】",
+      "thumbnail": "https://i.ytimg.com/vi/vnyg35edHJY/hqdefault.jpg",
+      "publishedAt": "2026-12-27T08:37:00Z",
+      "url": "https://www.youtube.com/watch?v=vnyg35edHJY"
+    },
+    {
+      "memberName": "猫汰つな",
+      "channelId": "UCIjdfjcSaEgdjwbgjxC3ZWg",
+      "channelTitle": "猫汰つな / Nekota Tsuna",
+      "videoId": "z-P8VsTmA-0",
+      "title": "【APEX】ﾋﾞﾖﾝｰ　【ぶいすぽ / 猫汰つな】",
+      "thumbnail": "https://i.ytimg.com/vi/z-P8VsTmA-0/hqdefault.jpg",
+      "publishedAt": "2026-12-27T06:20:07Z",
+      "url": "https://www.youtube.com/watch?v=z-P8VsTmA-0"
+    }
+  ]
 }
